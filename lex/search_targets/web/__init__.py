@@ -1,0 +1,1 @@
+"""Public web source adapters."""

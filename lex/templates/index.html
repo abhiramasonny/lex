@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+  <head>
+    <title>Lex</title>
+    <meta
+      name="description"
+      content="Lex is a legal research AI interface for source-backed analysis."
+    />
+
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <script>
+      // App-wide consts coming from the back-end
+      window.LEX_CONST = {{ app_consts | safe }};
+    </script>
+
+    <link rel="stylesheet" href="/static/index.css?v=ui-4" />
+
+    <script type="module" src="/static/components/ChatBubble.js?v=ui-4"></script>
+    <link rel="stylesheet" href="/static/components/ChatBubble.css?v=ui-4" />
+
+    <script type="module" src="/static/components/ChatFlow.js?v=ui-4"></script>
+    <link rel="stylesheet" href="/static/components/ChatFlow.css?v=ui-4" />
+
+    <script type="module" src="/static/components/ChatInput.js?v=ui-4"></script>
+    <link rel="stylesheet" href="/static/components/ChatInput.css?v=ui-4" />
+
+    <script type="module" src="/static/components/InspectDialog.js?v=ui-4"></script>
+    <link rel="stylesheet" href="/static/components/InspectDialog.css?v=ui-4" />
+
+    <script type="module" src="/static/components/SettingsDialog.js?v=ui-4"></script>
+    <link rel="stylesheet" href="/static/components/SettingsDialog.css?v=ui-4" />
+  </head>
+
+  <body>
+    <main>
+      <div id="chat">
+        <chat-flow></chat-flow>
+        <chat-input></chat-input>
+      </div>
+
+      <p class="legal-note">
+        Experimental research interface. Not legal advice.
+      </p>
+    </main>
+
+    <settings-dialog></settings-dialog>
+    <inspect-dialog></inspect-dialog>
+  </body>
+</html>
